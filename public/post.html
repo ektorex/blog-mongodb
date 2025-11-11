@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Artículo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="/">← Volver</a>
+  <div id="post"></div>
+
+  <h2>💬 Comentarios</h2>
+  <div id="comments"></div>
+
+  <h3>Agregar comentario</h3>
+  <form id="commentForm">
+    <input type="text" id="name" placeholder="Tu nombre" required><br>
+    <textarea id="text" rows="4" placeholder="Escribe tu comentario" required></textarea><br>
+    <button type="submit">Comentar</button>
+  </form>
+
+  <p id="status"></p>
+  <script src="js/post.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+    form {
+      background: #f7f7f7;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    input {
+      padding: 0.6rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      width: 100%;
+      margin: 0.5rem 0;
+    }
+    button {
+      padding: 0.6rem 1.2rem;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <h1>📝 Blog</h1>
+  <form id="loginForm">
+    <p>Ingresa tu <strong>ID de usuario</strong> para continuar</p>
+    <input type="text" id="user_id" placeholder="Ejemplo: 67301c47f4e7b0123456789a" required>
+    <button type="submit">Entrar</button>
+  </form>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

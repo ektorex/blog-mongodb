@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuevo Artículo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>✍️ Crear nuevo artículo</h1>
+ 
+  <form id="articleForm">
+    <label>Título:</label><br>
+    <input type="text" id="title" required><br><br>
+
+    <label>Contenido:</label><br>
+    <textarea id="text" rows="8" cols="60" required></textarea><br><br>
+
+  <label for="category">Categoría:</label>
+  <select id="category" required>
+    <option value="">Selecciona una categoría</option>
+  </select>
+
+<button type="submit">Publicar</button>
+  </form>
+
+  <p id="status"></p>
+  <a href="/">← Volver al blog</a>
+
+  <script src="js/new.js"></script>
+</body>
+</html>
+
